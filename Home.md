@@ -6,7 +6,7 @@ initial viewers of the site are directed to the index of authors (users).
 
 they may select the hyperlinked author name to view that particular author's posts. 
 
-a nav bar allows them to switch to all of the blog posts, as well as, sign up for a registered user account. 
+a nav bar allows them to switch to the community blog posts page, as well as, sign up for a registered user account, or login for returning users. 
 
 all data for accounts is remotely stored remotely in a myPHPadmin db, that the application handles, and queries for content additions (templates use jinja to insert data, i.e. username, blog title, blog body, entry date, and entry number in relation to entries to the community blog). 
 
